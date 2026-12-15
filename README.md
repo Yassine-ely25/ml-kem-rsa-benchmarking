@@ -9,9 +9,7 @@ The thesis investigates the security of lattice-based cryptography, the quantum 
 ## Bachelor's Thesis
 
 **Title:** Quantum Threats to RSA and the Resilience of Kyber (ML-KEM): A Comprehensive Study of Post-Quantum Cryptographic Security
-
-**Author:** Yassine El Younsi  
-**Supervisor:** Prof. Eduardo Solana  
+ 
 **Institution:** University of Geneva  
 **Academic Year:** 2024–2025
 
